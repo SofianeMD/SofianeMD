@@ -6,7 +6,7 @@
 
 Assistant Portfolio Manager chez Sterling & Pierce · Je développe des outils de pricing, de gestion du risque et d'automatisation
 
-🎯 **Recherche un stage de 6 mois en finance de marché, disponible dès janvier 2027**
+**Recherche un stage de 6 mois en finance de marché, disponible dès janvier 2027**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sofiane_Mehdaoui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sofiane-mehdaoui/)
 
@@ -14,7 +14,7 @@ Assistant Portfolio Manager chez Sterling & Pierce · Je développe des outils d
 
 ---
 
-### 👋 À propos
+### À propos
 
 Je travaille à la croisée des marchés et du code. Chez **Sterling & Pierce**, en tant qu'Assistant Portfolio Manager, je participe à :
 
@@ -24,7 +24,7 @@ Je travaille à la croisée des marchés et du code. Chez **Sterling & Pierce**,
 
 J'aime comprendre *pourquoi* les prix bougent, pas seulement *comment* le coder.
 
-### 🧰 Stack
+### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -36,14 +36,14 @@ J'aime comprendre *pourquoi* les prix bougent, pas seulement *comment* le coder.
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Bloomberg](https://img.shields.io/badge/Bloomberg_Terminal-000000?style=flat&logo=bloomberg&logoColor=white)
 
-### 📈 Projets
+### Projets
 
 | Projet | Description | Stack |
 |---|---|---|
 | [**finance-options-pricer**](https://github.com/SofianeMD/finance-options-pricer) | Pricer d'options et de produits structurés (Phoenix, Athéna, accumulateur, DRA) : Black-Scholes et Monte Carlo, grecs, booking dans un book Excel, PnL du portefeuille. Projet d'équipe, 53 tests. | Python · Flask · NumPy |
 | [**newsletter-automatisee**](https://github.com/SofianeMD/newsletter-automatisee) | Newsletter macro et géopolitique générée et publiée chaque matin sans intervention : collecte RSS, rédaction, PDF carrousel, publication LinkedIn. | Python · HTML/CSS |
 
-### 🎯 En ce moment
+### En ce moment
 
 - Ajouter au pricer la **VaR et l'Expected Shortfall** du portefeuille, et la couverture delta / gamma / vega
 - Réécrire le pricer en **C#**
@@ -52,13 +52,13 @@ J'aime comprendre *pourquoi* les prix bougent, pas seulement *comment* le coder.
 ---
 
 <details>
-<summary>🇬🇧 <b>English version</b></summary>
+<summary><b>English version</b></summary>
 
 <br>
 
 **Markets × Code.** Assistant Portfolio Manager at **Sterling & Pierce** (Paris), building tools for pricing, risk management and automation.
 
-🎯 **Looking for a 6-month internship in capital markets, available from January 2027.**
+**Looking for a 6-month internship in capital markets, available from January 2027.**
 
 At Sterling & Pierce, I contribute to:
 
